@@ -77,6 +77,12 @@ I'm a **Data Analyst & ML practitioner** currently pursuing my **M.Sc. in Data A
 </p>
 
 ---
+## 🌐 Languages
+
+![English](https://img.shields.io/badge/English-C1-2c5364?style=for-the-badge)
+![German](https://img.shields.io/badge/German-A2%20→%20B1-2c5364?style=for-the-badge)
+
+---
 
 ## 🚀 Featured Projects
 
@@ -164,15 +170,9 @@ Data-driven market entry analysis for robotics divisions using financial modelli
 | Degree | Institution | Period | Grade |
 |---|---|---|---|
 | 🇩🇪 M.Sc. Data Analytics & Decision Science | RWTH Aachen | Oct 2024 – Present | 2.3 |
-| 🇮🇳 B.E. Electrical Engineering | Savitribai Phule Pune University | Aug 2018 – May 2022 | 8.84 / 10 (≈ 1.7 GER) |
+| 🇮🇳 B.E. Electrical Engineering | Savitribai Phule Pune University | Aug 2018 – May 2022 | 1.7 |
 
 ---
-
-## 🌐 Languages
-
-![English](https://img.shields.io/badge/English-C1-2c5364?style=for-the-badge)
-![German](https://img.shields.io/badge/German-A2%20→%20B1-2c5364?style=for-the-badge)
-
 ---
 
 <div align="center">
