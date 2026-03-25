@@ -157,22 +157,6 @@ Data-driven market entry analysis for robotics divisions using financial modelli
 - DCF valuation: Classical robots delivered **positive NPV (>€3M)** under all sensitivity scenarios
 - Recommended cobot pricing: **€13K–€37.5K** | Classical robots: **€30K–€115K**
 - Portfolio analysis via BCG matrix; applied cost-plus and value-based pricing models
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Aaryan-Tarambale&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aaryan-Tarambale&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aaryan-Tarambale&theme=tokyonight&hide_border=true" />
-</div>
-
 ---
 
 ## 🎓 Education
