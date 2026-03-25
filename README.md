@@ -173,7 +173,6 @@ Data-driven market entry analysis for robotics divisions using financial modelli
 | 🇮🇳 B.E. Electrical Engineering | Savitribai Phule Pune University | Aug 2018 – May 2022 | 1.7 |
 
 ---
----
 
 <div align="center">
 
