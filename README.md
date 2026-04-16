@@ -105,6 +105,16 @@ End-to-end reporting pipeline covering **10 countries**, **3 product categories*
 - Built interactive Tableau dashboard with sales trends, cost breakdown & segment profitability
 
 ---
+### 📱 [Telco Customer Churn Prediction](https://github.com/Aaryan-Tarambale)
+> **Python · Scikit-learn · Pandas · Streamlit**
+ 
+Binary classification pipeline to predict customer churn across **7,043 telecom customers** — deployed as a live web app for real-time risk assessment.
+- EDA performed on training data only to **prevent data leakage**; engineered 4 business-driven features (tenure binning, subscription tier, charge ratio)
+- Applied **RFE to reduce 56 encoded features → 20** with zero performance loss, validated via 5-Fold Stratified Cross Validation
+- Compared Logistic Regression, Random Forest, and Gradient Boosting — Logistic Regression achieved **CV ROC-AUC of 0.8499** and **80% churn recall**
+- Deployed a **Streamlit web app** enabling real-time customer churn risk assessment
+
+---
 
 ### 🏭 [Garment Factory Underachiever Detection](https://github.com/Aaryan-Tarambale)
 > **Python · Scikit-learn · Pandas · Seaborn**
